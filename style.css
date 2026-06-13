@@ -1,0 +1,185 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  line-height:1.6;
+  background:#f4f4f4;
+}
+
+/* Navbar */
+
+header{
+  background:#0f172a;
+  color:white;
+  padding:20px 50px;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  font-size:28px;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
+
+/* Hero Section */
+
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:50px;
+  gap:40px;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero-text h2{
+  font-size:45px;
+  margin-bottom:20px;
+}
+
+.hero-text p{
+  margin-bottom:20px;
+  font-size:18px;
+}
+
+.hero-text button{
+  padding:12px 25px;
+  border:none;
+  background:#38bdf8;
+  color:white;
+  font-size:16px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.hero-text button:hover{
+  background:#0284c7;
+}
+
+.hero-image{
+  flex:1;
+}
+
+.hero-image img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* Features */
+
+.features{
+  padding:60px 50px;
+  text-align:center;
+  background:white;
+}
+
+.features h2{
+  margin-bottom:40px;
+  font-size:35px;
+}
+
+.feature-container{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.feature-box{
+  background:#f1f5f9;
+  padding:30px;
+  border-radius:10px;
+  width:300px;
+  transition:0.3s;
+}
+
+.feature-box:hover{
+  transform:translateY(-5px);
+}
+
+/* Testimonials */
+
+.testimonials{
+  padding:60px 50px;
+  text-align:center;
+}
+
+.testimonials h2{
+  margin-bottom:40px;
+  font-size:35px;
+}
+
+.testimonial-container{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.testimonial-box{
+  background:white;
+  width:300px;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+
+footer{
+  background:#0f172a;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+  .navbar{
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .hero-text h2{
+    font-size:35px;
+  }
+
+  .nav-links{
+    flex-direction:column;
+    align-items:center;
+  }
+
+}
